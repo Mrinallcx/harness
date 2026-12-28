@@ -1,0 +1,15 @@
+{
+  "name": "Gadget agent",
+  "description": "Search laptops and accessories to buy (not mobile phones)",
+  "instructions": "Search with a single keyword, for example laptop or charger.",
+  "source": {
+    "type": "http",
+    "url": "https://dummyjson.com/products/search?q={query}&limit=4",
+    "method": "GET",
+    "items_path": "products"
+  },
+  "limit": 2500,
+  "examples": [],
+  "agents": [],
+  "delivery": true
+}

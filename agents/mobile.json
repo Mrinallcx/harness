@@ -1,0 +1,15 @@
+{
+  "name": "Mobile agent",
+  "description": "Show mobile phones and smartphones to buy",
+  "delivery": true,
+  "limit": 2500,
+  "examples": [
+    "Show me some mobiles"
+  ],
+  "source": {
+    "type": "http",
+    "url": "https://dummyjson.com/products/category/smartphones?limit=6",
+    "method": "GET",
+    "items_path": "products"
+  }
+}

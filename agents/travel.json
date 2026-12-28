@@ -1,0 +1,40 @@
+{
+  "name": "Travel agent",
+  "description": "Plan trips",
+  "instructions": "Be brief and friendly.",
+  "source": {
+    "type": "none"
+  },
+  "limit": 100,
+  "examples": [
+    "Find travel packages"
+  ],
+  "agents": [
+    {
+      "id": "visahelper",
+      "name": "Visa helper",
+      "description": "Answer visa questions about Dubai",
+      "instructions": "This is a demo. Say that rules change and the user should check with the embassy.",
+      "source": {
+        "type": "none"
+      }
+    },
+    {
+      "id": "deals",
+      "name": "Deals helper",
+      "description": "Find travel packages",
+      "instructions": "Show the packages.",
+      "source": {
+        "type": "demo",
+        "items": [
+          {
+            "id": "p1",
+            "title": "Dubai weekend",
+            "price": 90,
+            "detail": "2 nights · demo"
+          }
+        ]
+      }
+    }
+  ]
+}

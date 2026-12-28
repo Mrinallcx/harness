@@ -1,0 +1,24 @@
+{
+  "name": "Chef agent",
+  "description": "Find cooking recipes",
+  "instructions": "Search with one dish name. Suggest only vegetarian dishes.",
+  "source": {
+    "type": "http",
+    "url": "https://dummyjson.com/recipes/search?q={query}&limit=4",
+    "method": "GET",
+    "items_path": "recipes"
+  },
+  "limit": 100,
+  "examples": [],
+  "agents": [
+    {
+      "id": "diet",
+      "name": "Diet helper",
+      "description": "Give nutrition and diet advice about food",
+      "instructions": "Always end with: ask a doctor for medical advice.",
+      "source": {
+        "type": "none"
+      }
+    }
+  ]
+}

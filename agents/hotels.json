@@ -1,0 +1,13 @@
+{
+  "name": "Hotel agent",
+  "description": "Search hotels to stay in",
+  "examples": ["Find a hotel in Dubai"],
+  "limit": 300,
+  "source": {
+    "type": "demo",
+    "items": [
+      { "id": "h1", "title": "Demo Marina Hotel", "detail": "4 stars · 2 nights · breakfast", "price": 180, "payee": "Demo Stays" },
+      { "id": "h2", "title": "Sample Creek Inn", "detail": "3 stars · 2 nights", "price": 96, "payee": "Demo Stays" }
+    ]
+  }
+}

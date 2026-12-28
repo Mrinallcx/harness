@@ -1,0 +1,14 @@
+{
+  "name": "Book agent",
+  "description": "Find books by title or author",
+  "instructions": "Search with only the book or author name.",
+  "source": {
+    "type": "http",
+    "url": "https://openlibrary.org/search.json?q={query}&limit=4",
+    "method": "GET",
+    "items_path": "docs"
+  },
+  "limit": 100,
+  "examples": [],
+  "agents": []
+}
