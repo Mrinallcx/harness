@@ -1,0 +1,13 @@
+# Runs on the local Ollama model; no cloud key is used.
+model = "qwen3.5:4b"
+provider = "openai"
+base_url = "http://127.0.0.1:11434/v1"
+api_key_env = "OLLAMA_KEY"   # any non-empty value
+reasoning_effort = "low"     # "none" answers faster but shows no thinking
+context_limit = 8192
+max_tokens = 1200
+web = "off"
+sandbox = "local"            # no isolation: middleware/pre_tool allows only the five tools below
+approval = "ask"             # `pay` is the only tool that is not safe
+max_turns = 30
+mcp_tools = "listed"       # a plug-in MCP server should be small: the local model has little room

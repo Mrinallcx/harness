@@ -1,0 +1,101 @@
+{
+  "flight": [
+    {
+      "id": "f1",
+      "title": "Delhi → Dubai, 06:10",
+      "detail": "Non-stop · 3h 45m",
+      "price": 212,
+      "payee": "Demo Air",
+      "code": "DA 204",
+      "from": "DEL",
+      "to": "DXB",
+      "depart": "06:10",
+      "arrive": "08:25",
+      "minutes": 225,
+      "stops": "Non-stop",
+      "cabin": "Economy",
+      "bag": "30 kg bag"
+    },
+    {
+      "id": "f2",
+      "title": "Delhi → Dubai, 21:30",
+      "detail": "1 stop · 7h 05m",
+      "price": 168,
+      "payee": "Sample Wings",
+      "code": "SW 518",
+      "from": "DEL",
+      "to": "DXB",
+      "depart": "21:30",
+      "arrive": "03:05 +1",
+      "minutes": 425,
+      "stops": "1 stop",
+      "cabin": "Economy",
+      "bag": "20 kg bag"
+    },
+    {
+      "id": "f3",
+      "title": "Delhi → Dubai, business",
+      "detail": "Non-stop · 3h 40m",
+      "price": 890,
+      "payee": "Demo Air",
+      "code": "DA 210",
+      "from": "DEL",
+      "to": "DXB",
+      "depart": "09:40",
+      "arrive": "11:50",
+      "minutes": 220,
+      "stops": "Non-stop",
+      "cabin": "Business",
+      "bag": "2 × 32 kg"
+    }
+  ],
+  "shopping": [
+    {
+      "id": "s1",
+      "title": "Wireless headphones",
+      "detail": "30 h battery · arrives in 2 days",
+      "price": 64,
+      "payee": "Mock Store",
+      "rating": 4.4,
+      "reviews": 812,
+      "delivery": "2 days",
+      "specs": [
+        "30 h battery",
+        "Bluetooth 5.3"
+      ]
+    },
+    {
+      "id": "s2",
+      "title": "Noise-cancelling headphones",
+      "detail": "40 h battery · arrives in 4 days",
+      "price": 149,
+      "payee": "Sample Mart",
+      "rating": 4.7,
+      "reviews": 2140,
+      "delivery": "4 days",
+      "specs": [
+        "40 h battery",
+        "Noise cancelling"
+      ]
+    }
+  ],
+  "crypto": [
+    {
+      "symbol": "BTC"
+    },
+    {
+      "symbol": "ETH"
+    },
+    {
+      "symbol": "SOL"
+    }
+  ],
+  "stocks": [
+    {
+      "symbol": "ACME"
+    },
+    {
+      "symbol": "GLOBEX"
+    }
+  ]
+}
