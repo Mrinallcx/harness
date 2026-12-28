@@ -1,0 +1,6 @@
+#!/bin/sh
+# Only the harness tools may run: no shell, no files, nothing else.
+case "$(/usr/bin/jq -r .tool)" in
+  find_flights|find_products|crypto_quotes|stock_quotes|pay) exit 0 ;;
+  *) echo "that tool is not allowed here"; exit 1 ;;
+esac
