@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.tools/
+.env
+agent/.egin/
+agent/workspace/
+server/state.json
+server/.egin-agent/
+.env
