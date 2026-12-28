@@ -1,0 +1,224 @@
+/* Theme variables below are copied from Scira's app/globals.css (AGPL-3.0, see NOTICE.md). */
+@import "tailwindcss";
+
+:root {
+  /* Sugar-high syntax highlighting - Light theme */
+
+  --font-be-vietnam-pro: 'Be Vietnam Pro';
+  --background: oklch(0.9821 0 0);
+  --foreground: oklch(0.2435 0 0);
+  --card: oklch(0.9911 0 0);
+  --card-foreground: oklch(0.2435 0 0);
+  --popover: oklch(0.9911 0 0);
+  --popover-foreground: oklch(0.2435 0 0);
+  --primary: oklch(0.4341 0.0392 41.9938);
+  --primary-foreground: oklch(1 0 0);
+  --secondary: oklch(0.92 0.0651 74.3695);
+  --secondary-foreground: oklch(0.3499 0.0685 40.8288);
+  --muted: oklch(0.9521 0 0);
+  --muted-foreground: oklch(0.5032 0 0);
+  --accent: oklch(0.931 0 0);
+  --accent-foreground: oklch(0.2435 0 0);
+  --destructive: oklch(0.6271 0.1936 33.339);
+  --destructive-foreground: oklch(1 0 0);
+  --border: oklch(0.8822 0 0);
+  --input: oklch(0.8822 0 0);
+  --ring: oklch(0.4341 0.0392 41.9938);
+  --chart-1: oklch(0.4341 0.0392 41.9938);
+  --chart-2: oklch(0.92 0.0651 74.3695);
+  --chart-3: oklch(0.931 0 0);
+  --chart-4: oklch(0.9367 0.0523 75.5009);
+  --chart-5: oklch(0.4338 0.0437 41.6746);
+  --sidebar: oklch(0.9881 0 0);
+  --sidebar-foreground: oklch(0.2645 0 0);
+  --sidebar-primary: oklch(0.325 0 0);
+  --sidebar-primary-foreground: oklch(0.9881 0 0);
+  --sidebar-accent: oklch(0.9761 0 0);
+  --sidebar-accent-foreground: oklch(0.325 0 0);
+  --sidebar-border: oklch(0.9401 0 0);
+  --sidebar-ring: oklch(0.7731 0 0);
+  --radius: 0.875rem;
+  --shadow-x: 0;
+  --shadow-y: 1px;
+  --shadow-blur: 3px;
+  --shadow-spread: 0px;
+  --shadow-opacity: 0.1;
+  --shadow-color: oklch(0 0 0);
+  --shadow-2xs: 0 1px 3px 0px hsl(0 0% 0% / 0.05);
+  --shadow-xs: 0 1px 3px 0px hsl(0 0% 0% / 0.05);
+  --shadow-sm: 0 1px 3px 0px hsl(0 0% 0% / 0.1), 0 1px 2px -1px hsl(0 0% 0% / 0.1);
+  --shadow: 0 1px 3px 0px hsl(0 0% 0% / 0.1), 0 1px 2px -1px hsl(0 0% 0% / 0.1);
+  --shadow-md: 0 1px 3px 0px hsl(0 0% 0% / 0.1), 0 2px 4px -1px hsl(0 0% 0% / 0.1);
+  --shadow-lg: 0 1px 3px 0px hsl(0 0% 0% / 0.1), 0 4px 6px -1px hsl(0 0% 0% / 0.1);
+  --shadow-xl: 0 1px 3px 0px hsl(0 0% 0% / 0.1), 0 8px 10px -1px hsl(0 0% 0% / 0.1);
+  --shadow-2xl: 0 1px 3px 0px hsl(0 0% 0% / 0.25);
+  --tracking-normal: 0em;
+  --spacing: 0.25rem;
+  --chart-background: oklch(1 0 0);
+  --chart-foreground: oklch(0.145 0.004 285);
+  --chart-foreground-muted: oklch(0.55 0.014 260);
+  --chart-line-primary: var(--chart-1);
+  --chart-line-secondary: var(--chart-2);
+  --chart-crosshair: oklch(0.4 0.1828 274.34);
+  --chart-grid: oklch(0.9 0 0);
+  --chart-tooltip-background: oklch(0.21 0.006 285 / 0.8);
+  --chart-tooltip-foreground: oklch(0.985 0 0);
+  --chart-tooltip-muted: oklch(0.65 0.01 260);
+  --chart-marker-background: oklch(0.97 0.005 260);
+  --chart-marker-border: oklch(0.85 0.01 260);
+  --chart-marker-foreground: oklch(0.3 0.01 260);
+  --chart-ring-background: oklch(0.9 0.005 260 / 0.25);
+  --chart-label: oklch(0.45 0.01 260);
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --font-sans: "Geist Variable", sans-serif;
+  --font-mono: "Geist Mono Variable", monospace;
+  --font-instrument-serif: "Instrument Serif", serif;
+  --font-be-vietnam-pro: "Be Vietnam Pro", sans-serif;
+}
+
+:root { --font-body: "Geist Variable", sans-serif; --font-display: "Geist Variable", sans-serif; }
+/* Arc UI reads --accent as the brand color; inside its dialog, give it Scira's primary. */
+[role="dialog"] { --accent: var(--primary); --accent-strong: var(--primary); --accent-foreground: var(--primary-foreground); }
+body { margin: 0; background: var(--background); color: var(--foreground); font-family: var(--font-sans); }
+@layer base { * { border-color: var(--border); } button:not(:disabled), select { cursor: pointer; } }
+.scrollbar-none { scrollbar-width: none; }
+.scroll-fade-x { mask-image: linear-gradient(to right, transparent, #000 20px, #000 calc(100% - 32px), transparent); }
+.actions { display: flex; justify-content: flex-end; gap: 8px; flex-wrap: wrap; margin-top: 8px; }
+.plain { list-style: none; padding: 0; margin: 0 0 12px; display: grid; gap: 6px; max-height: 30dvh; overflow: auto; }
+.plain li { display: flex; justify-content: space-between; gap: 12px; }
+.muted { color: var(--muted-foreground); }
+
+/* Dark variables, also from Scira (see NOTICE.md). */
+:root.dark[data-theme="dark"] {
+  /* Sugar-high syntax highlighting - Dark theme */
+
+  --font-be-vietnam-pro: 'Be Vietnam Pro';
+  --background: oklch(0.1776 0 0);
+  --foreground: oklch(0.9491 0 0);
+  --card: oklch(0.2134 0 0);
+  --card-foreground: oklch(0.9491 0 0);
+  --popover: oklch(0.2134 0 0);
+  --popover-foreground: oklch(0.9491 0 0);
+  --primary: oklch(0.9247 0.0524 66.1732);
+  --primary-foreground: oklch(0.2029 0.024 200.1962);
+  --secondary: oklch(0.3163 0.019 63.6992);
+  --secondary-foreground: oklch(0.9247 0.0524 66.1732);
+  --muted: oklch(0.252 0 0);
+  --muted-foreground: oklch(0.7699 0 0);
+  --accent: oklch(0.285 0 0);
+  --accent-foreground: oklch(0.9491 0 0);
+  --destructive: oklch(0.6271 0.1936 33.339);
+  --destructive-foreground: oklch(1 0 0);
+  --border: oklch(0.2351 0.0115 91.7467);
+  --input: oklch(0.4017 0 0);
+  --ring: oklch(0.9247 0.0524 66.1732);
+  --chart-1: oklch(0.9247 0.0524 66.1732);
+  --chart-2: oklch(0.3163 0.019 63.6992);
+  --chart-3: oklch(0.285 0 0);
+  --chart-4: oklch(0.3481 0.0219 67.0001);
+  --chart-5: oklch(0.9245 0.0533 67.0855);
+  --sidebar: oklch(0.2103 0.0059 285.8852);
+  --sidebar-foreground: oklch(0.9674 0.0013 286.3752);
+  --sidebar-primary: oklch(0.4882 0.2172 264.3763);
+  --sidebar-primary-foreground: oklch(1 0 0);
+  --sidebar-accent: oklch(0.2739 0.0055 286.0326);
+  --sidebar-accent-foreground: oklch(0.9674 0.0013 286.3752);
+  --sidebar-border: oklch(0.2739 0.0055 286.0326);
+  --sidebar-ring: oklch(0.8711 0.0055 286.286);
+  --radius: 0.875rem;
+  --shadow-x: 0;
+  --shadow-y: 1px;
+  --shadow-blur: 3px;
+  --shadow-spread: 0px;
+  --shadow-opacity: 0.1;
+  --shadow-color: oklch(0 0 0);
+  --shadow-2xs: 0 1px 3px 0px hsl(0 0% 0% / 0.05);
+  --shadow-xs: 0 1px 3px 0px hsl(0 0% 0% / 0.05);
+  --shadow-sm: 0 1px 3px 0px hsl(0 0% 0% / 0.1), 0 1px 2px -1px hsl(0 0% 0% / 0.1);
+  --shadow: 0 1px 3px 0px hsl(0 0% 0% / 0.1), 0 1px 2px -1px hsl(0 0% 0% / 0.1);
+  --shadow-md: 0 1px 3px 0px hsl(0 0% 0% / 0.1), 0 2px 4px -1px hsl(0 0% 0% / 0.1);
+  --shadow-lg: 0 1px 3px 0px hsl(0 0% 0% / 0.1), 0 4px 6px -1px hsl(0 0% 0% / 0.1);
+  --shadow-xl: 0 1px 3px 0px hsl(0 0% 0% / 0.1), 0 8px 10px -1px hsl(0 0% 0% / 0.1);
+  --shadow-2xl: 0 1px 3px 0px hsl(0 0% 0% / 0.25);
+  --chart-background: oklch(0.145 0 0);
+  --chart-foreground: oklch(0.85 0.004 285);
+  --chart-foreground-muted: oklch(0.65 0.01 260);
+  --chart-line-primary: var(--chart-1);
+  --chart-line-secondary: var(--chart-2);
+  --chart-crosshair: oklch(0.55 0 0);
+  --chart-grid: oklch(0.25 0 0);
+  --chart-tooltip-background: oklch(0.18 0.006 285 / 0.95);
+  --chart-tooltip-foreground: oklch(0.985 0 0);
+  --chart-tooltip-muted: oklch(0.65 0.01 260);
+  --chart-marker-background: oklch(0.25 0.01 260);
+  --chart-marker-border: oklch(0.4 0.01 260);
+  --chart-marker-foreground: oklch(0.9 0 0);
+  --chart-ring-background: oklch(0.35 0.01 260 / 0.25);
+  --chart-label: oklch(0.65 0.01 260);
+}
+.side { background: color-mix(in oklab, var(--background), var(--foreground) 4%); }
+.side-field { background: color-mix(in oklab, var(--background), var(--foreground) 10%); }
+
+/* Price up and down. Always shown with an arrow or candle fill, never by colour alone. */
+:root { --up: #0f7b4f; --down: #c4362b; }
+:root.dark { --up: #35b37e; --down: #f0645a; }
+
+/* PayAgent colours, taken from payagent.co: blue #2b6bff on white with near-black text. These come
+   last, so they replace the Scira colours above; delete this block to get those back. */
+:root {
+  --background: #ffffff; --foreground: #0f0f0f;
+  --card: #ffffff; --card-foreground: #0f0f0f; --popover: #ffffff; --popover-foreground: #0f0f0f;
+  --primary: #2b6bff; --primary-foreground: #ffffff; --ring: #2b6bff;
+  --secondary: #e4edff; --secondary-foreground: #1746c9;
+  --muted: #f3f6fd; --muted-foreground: #4f5a73;
+  --accent: #edf2ff; --accent-foreground: #0f172b;
+  --border: #e1e7f5; --input: #e1e7f5;
+  --sidebar: #f6f8ff; --sidebar-primary: #2b6bff; --sidebar-accent: #edf2ff;
+  --chart-1: #2b6bff; --chart-2: #e4edff; --chart-4: #d5e2ff; --chart-5: #1746c9;
+}
+:root.dark[data-theme="dark"] {
+  --background: #0b0f1a; --foreground: #eef2ff;
+  --card: #121828; --card-foreground: #eef2ff; --popover: #121828; --popover-foreground: #eef2ff;
+  --primary: #2b6bff; --primary-foreground: #ffffff; --ring: #6b97ff;
+  --secondary: #1b2a52; --secondary-foreground: #c3d4ff;
+  --muted: #171e30; --muted-foreground: #a6b0ca;
+  --accent: #1c2439; --accent-foreground: #eef2ff;
+  --border: #232c45; --input: #35426a;
+  --sidebar: #0f1422; --sidebar-primary: #2b6bff; --sidebar-accent: #1c2439;
+  --chart-1: #6b97ff; --chart-2: #1b2a52; --chart-4: #24386c; --chart-5: #9cbaff;
+}
+.side { background: color-mix(in oklab, var(--background), var(--primary) 4%); }
+.side-field { background: color-mix(in oklab, var(--background), var(--primary) 11%); }
